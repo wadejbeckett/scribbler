@@ -4,7 +4,7 @@ A small Thunderbird extension: right-click a message, choose **Add note…**, an
 
 The message header's **Note** button opens the note for the message you are reading. The main toolbar's **Note** button (top right) shows **All notes**, newest first, with search; clicking one jumps to its message. The editor is a drop-down panel, so it always appears in front. It saves as you type; **Done**, Escape or Ctrl+Enter close it, and **Delete note** removes the note and tag. If no panel can open, the editor opens in a tab.
 
-Download `scribbler.xpi` from [Releases](https://github.com/wadejbeckett/scribbler/releases) or build it with `./build.sh`, then in Thunderbird go to Add-ons and Themes, gear menu, **Install Add-on From File**, and pick `scribbler.xpi`. Licensed GPLv3.
+Download `scribbler.xpi` from [Releases](https://github.com/wadejbeckett/scribbler/releases) or build it with `./build.sh`, then in Thunderbird go to Add-ons and Themes, gear menu, **Install Add-on From File**, and pick `scribbler.xpi`. Licensed under [GPL-3.0-or-later](LICENSE).
 
 Scribbler was called tNOTE until version 0.7.0. It keeps the same add-on ID, so installing it over tNOTE updates it in place and keeps your notes.
 

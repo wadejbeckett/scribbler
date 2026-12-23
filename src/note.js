@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
 // The note saves itself as you type, so closing the panel by clicking elsewhere
 // never loses it.
 const params = new URLSearchParams(location.search);

@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Shows the note as a slim bar at the top of the open message. The shadow root
 // keeps the email's CSS off the bar's contents (not off the host element itself).
 (async () => {

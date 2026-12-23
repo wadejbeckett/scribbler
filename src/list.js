@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
 // All notes, newest message first. Clicking one selects its message in this
 // window's mail tab and opens the note in this panel; ✕ deletes a note.
 const list = document.getElementById("list");

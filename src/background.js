@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Notes live in storage.local under "note:<Message-ID>", so they follow the
 // message across folders. A green "Note" tag marks noted messages in the list.
 const TAG = "mailnote";
